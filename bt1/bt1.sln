@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36128.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Frm_Login", "Frm_Login\Frm_Login.csproj", "{13BDEFC1-2A66-498E-AF41-66BCEBEFDE9B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Frm_Menu", "Frm_Menu\Frm_Menu.csproj", "{A24D63EF-3C58-4AF5-8C02-F6F849F6B408}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "importExcel", "importExcel\importExcel.csproj", "{839BE278-4E49-449B-8F10-286A4015DD18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13BDEFC1-2A66-498E-AF41-66BCEBEFDE9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13BDEFC1-2A66-498E-AF41-66BCEBEFDE9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13BDEFC1-2A66-498E-AF41-66BCEBEFDE9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13BDEFC1-2A66-498E-AF41-66BCEBEFDE9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A24D63EF-3C58-4AF5-8C02-F6F849F6B408}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A24D63EF-3C58-4AF5-8C02-F6F849F6B408}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A24D63EF-3C58-4AF5-8C02-F6F849F6B408}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A24D63EF-3C58-4AF5-8C02-F6F849F6B408}.Release|Any CPU.Build.0 = Release|Any CPU
+		{839BE278-4E49-449B-8F10-286A4015DD18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{839BE278-4E49-449B-8F10-286A4015DD18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{839BE278-4E49-449B-8F10-286A4015DD18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{839BE278-4E49-449B-8F10-286A4015DD18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4732E93B-B2DE-4A6C-8F10-49817515989D}
+	EndGlobalSection
+EndGlobal

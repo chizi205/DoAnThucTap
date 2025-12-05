@@ -1,0 +1,8 @@
+D:\BaiTapThucTap\bt1\bt\bin\Debug\bt.exe.config
+D:\BaiTapThucTap\bt1\bt\bin\Debug\bt.exe
+D:\BaiTapThucTap\bt1\bt\bin\Debug\bt.pdb
+D:\BaiTapThucTap\bt1\bt\obj\Debug\bt.Properties.Resources.resources
+D:\BaiTapThucTap\bt1\bt\obj\Debug\bt.csproj.GenerateResource.cache
+D:\BaiTapThucTap\bt1\bt\obj\Debug\bt.csproj.CoreCompileInputs.cache
+D:\BaiTapThucTap\bt1\bt\obj\Debug\bt.exe
+D:\BaiTapThucTap\bt1\bt\obj\Debug\bt.pdb
